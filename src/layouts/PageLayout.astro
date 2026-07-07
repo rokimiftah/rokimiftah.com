@@ -1,0 +1,28 @@
+---
+import Head from "@components/Head.astro";
+import TableOfContents from "@components/TableOfContents.astro";
+import type { MarkdownHeading } from "astro";
+
+type Props = {
+  title: string;
+  description: string;
+  url: URL;
+  heading?: MarkdownHeading[];
+};
+
+const { title, description, url, heading } = Astro.props;
+const tocHeadings: MarkdownHeading[] = heading ?? [];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <Head title={title} description={description} url={url} />
+  </head>
+  <body>
+    <main class="relative">
+      <slot />
+      {tocHeadings.length >= 2 && <TableOfContents headings={tocHeadings} title={title} />}
+    </main>
+  </body>
+</html>

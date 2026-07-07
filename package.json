@@ -1,0 +1,36 @@
+{
+  "name": "rokimiftah.com",
+  "type": "module",
+  "scripts": {
+    "astro": "bunx astro",
+    "build": "bunx astro build",
+    "dev": "bunx astro dev",
+    "format": "prettier --write .",
+    "format:lint:typecheck": "bun run format && bun run lint:typecheck",
+    "lint": "biome check --write .",
+    "lint:typecheck": "bun run lint && bun run typecheck",
+    "preview": "bunx astro preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "5.0.3",
+    "@astrojs/sitemap": "^3.7.3",
+    "@tailwindcss/typography": "^0.5.20",
+    "@tailwindcss/vite": "^4.3.2",
+    "astro": "6.1.6",
+    "astro-seo": "^1.1.0",
+    "clsx": "^2.1.1",
+    "sharp": "^0.35.3",
+    "tailwind-merge": "^3.6.0",
+    "tailwindcss": "^4.3.2",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.2",
+    "prettier": "^3.9.4",
+    "prettier-plugin-astro": "^0.14.1",
+    "prettier-plugin-astro-organize-imports": "^0.4.12",
+    "prettier-plugin-tailwindcss": "^0.8.0",
+    "wrangler": "^4.107.0"
+  }
+}
